@@ -18,7 +18,7 @@ Or add it to your `pubspec.yaml` manually:
 
 ```yaml
 dependencies:
-  email_app_launcher: ^0.1.0
+  email_app_launcher: ^1.0.0
 ```
 
 On iOS there is one required `Info.plist` addition — see

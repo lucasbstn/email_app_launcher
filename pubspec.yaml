@@ -1,6 +1,6 @@
 name: email_app_launcher
 description: "List installed email apps and open the one the user picks. No UI included — modern open_mail_app replacement with Swift Package Manager support."
-version: 0.1.0
+version: 1.0.0
 repository: https://github.com/lucasbstn/email_app_launcher
 issue_tracker: https://github.com/lucasbstn/email_app_launcher/issues
 

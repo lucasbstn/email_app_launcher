@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'email_app_launcher'
-  s.version          = '0.1.0'
+  s.version          = '1.0.0'
   s.summary          = 'List installed email apps and open the one the user picks.'
   s.description      = <<-DESC
 List installed email apps and open the one the user picks. No UI included.
